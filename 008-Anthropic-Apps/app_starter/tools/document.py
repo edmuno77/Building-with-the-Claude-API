@@ -52,7 +52,7 @@ def document_path_to_markdown(
     extension = file_path.suffix.lower()
     if extension not in SUPPORTED_EXTENSIONS:
         raise ValueError(
-            f"Unsupported file type '{extension}'. Supported types: {', '.join(SUPPORTED_EXTENSIONS)}"
+            f"Unsupported file type '{extension}'. Supported types: {', '.join(sorted(SUPPORTED_EXTENSIONS))}"
         )
 
     binary_data = file_path.read_bytes()
