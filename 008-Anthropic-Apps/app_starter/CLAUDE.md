@@ -88,3 +88,7 @@ def my_tool(
 A `Field` without a `default` makes the parameter required for MCP clients. In a direct Python call (as in tests), omitting it passes the `FieldInfo` object instead of raising, so pass every argument explicitly.
 
 `document_path_to_markdown` in `tools/document.py` is a complete example of this format.
+
+## Code Style
+
+- Always apply appropriate types to function args
